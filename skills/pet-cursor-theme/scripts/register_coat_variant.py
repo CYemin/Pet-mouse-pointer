@@ -5,6 +5,7 @@ One common scale is measured per state, while per-frame alpha matching recovers
 translation. Source frame selection and reviewed timing remain unchanged.
 """
 from pathlib import Path
+import os
 from copy import deepcopy
 from statistics import median
 import argparse
@@ -144,7 +145,7 @@ def main():
     dest=args.output_config or assets/('partial-config.json' if review['missing'] else 'theme-config.json')
     dest.write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf-8')
     (assets/'registration-diagnostics.json').write_text(json.dumps(review,ensure_ascii=False,indent=2),encoding='utf-8')
-    font_path=next((p for p in ('C:/Windows/Fonts/msyh.ttc','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf') if Path(p).exists()),None)
+    font_path=next((p for p in (str(Path(os.environ.get('WINDIR', '.'))/'Fonts'/'msyh.ttc'),'/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf') if Path(p).exists()),None)
     font=ImageFont.truetype(font_path,16) if font_path else ImageFont.load_default(size=16)
     board=Image.new('RGB',(1280,max(1,math.ceil(len(states)/4))*320),'#f4efe6');draw=ImageDraw.Draw(board)
     for i,spec in enumerate(states):

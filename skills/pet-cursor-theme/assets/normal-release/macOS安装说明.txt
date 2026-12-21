@@ -1,0 +1,19 @@
+macOS 宠物鼠标指针安装说明
+================================
+
+适用系统：macOS（Intel 芯片与 Apple Silicon M 系列芯片，通过 Mousecape 导入应用）
+
+一、安装 Mousecape（首次使用只需操作一次）
+1. 如果使用合集，在 macOS 目录找到「Mousecape_1813.zip」和配套许可。单款 ZIP 不包含工具，请另从项目的 macOS 合集获取工具与许可，或使用你已安装的 Mousecape。首次安装时，完整解压后把 Mousecape.app 拖入「应用程序（Applications）」文件夹并打开。
+2. 说明：Mousecape_1813 为官方 Intel 版本，Apple Silicon（M 芯片）Mac 首次打开如系统提示安装 Rosetta，按系统弹窗提示完成即可。
+3. Mousecape 工具授权仅限个人非商业使用，完整条款见同目录「Mousecape-LICENSE.txt」。
+
+二、导入并应用宠物鼠标指针
+1. 将所选宠物颜色对应的「...-macOS.zip」完整解压。
+2. 若需标准日常尺寸，双击文件名以「32pt.cape」结尾的文件导入 Mousecape；若需大尺寸高清显示，双击「48pt.cape」结尾的文件（已内含 1× / 2× Retina 倍率，并含新版 macOS 防回退兼容条目）。
+3. 在 Mousecape 主题列表中选中刚导入的主题名称，点击窗口上的 Apply（应用）即可生效。
+
+三、切换大小与恢复系统指针
+- 调整大小：导入另一档尺寸（32 / 48 / 64 / 96 / 128pt）并在 Mousecape 列表选中后点击 Apply 即可。
+- 升级覆盖：如需重装同款主题，先在 Mousecape 恢复默认并删除旧同名条目，再导入新版 .cape。
+- 恢复默认：打开 Mousecape，在顶部菜单栏选择「Capes → Restore Defaults（恢复默认）」。

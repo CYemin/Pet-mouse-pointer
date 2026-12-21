@@ -6,15 +6,26 @@
 <main><small>YOUR DOG · 17 LITTLE EXPRESSIONS</small><h1>小狗的17种心情。</h1><p>同一只小狗，遇到不同任务会有不同表情：疑惑、等待、认真瞄准、用力拉扯，或认出主人。功能标记保留清楚的方向，点选状态用鼻尖定位。</p>
 <div class="toolbar"><button id="background">深浅背景</button><button id="hotspots">显示点击热点</button><label>试用尺寸 <select id="size"><option>32</option><option selected>48</option><option>64</option><option>96</option><option>128</option></select></label><select id="state" aria-label="选择试用状态"></select></div>
 <section id="cards"></section><section id="arena" class="playground"><strong id="chosen">正常选择</strong><p>在此区域体验当前指针，用鼻尖或操作标记的中心点选小圆点。网页以 PNG 帧模拟动画，系统应用使用包内 CUR / ANI。</p><div class="targets"><button class="target" aria-label="点选小圆点"></button><button class="target" aria-label="点选小圆点"></button><button class="target large" aria-label="点选大圆点"></button><span id="hits">已点中 0 次</span></div></section><textarea placeholder="这里试用宠物文本插入指针。"></textarea><footer>青色十字仅为热点说明，不包含在系统指针里。系统原生加载检查与实际应用手感是两类验证；部分软件使用自己的指针。默认包为48px，也提供32/64/96/128px。</footer></main>
+<style>
+:root{--cursor-preview-size:48px}
+main{max-width:1120px;padding:24px 20px}h1{font-size:25px}body{font-size:14px}
+#cards{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:18px 0}
+.card{padding:14px;border-radius:12px}.card h2{font-size:15px;margin:6px 0}
+.card p{font-size:12px;min-height:36px;margin:4px 0 10px}
+.artbox{width:var(--cursor-preview-size);height:var(--cursor-preview-size);aspect-ratio:auto;margin:6px auto 12px}
+.actual,.badge,.timing{display:none}.choose{font-size:12px;padding:3px 10px}
+.toolbar{padding:10px 0;gap:8px}button,select{padding:5px 10px;font-size:13px}
+@media(max-width:450px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:10px}main{padding:18px 12px}}
+</style>
 <script>
 const M=__MANIFEST__;
 let size=48,selected=(M.states.find(s=>s.role==='Arrow')||M.states[0]).id,hits=0;
 const active={},cards={},imageCache=new Map();
 const arena=document.querySelector('#arena'),chosen=document.querySelector('#chosen');
 document.title=M.name;
-if(M.pixel_art){document.querySelector('h1').textContent='小狗的17种像素心情。';document.querySelector('main > p').textContent='同一只小狗，用清晰的像素轮廓表达不同任务。动作峰值帧率、包含停顿的全循环平均帧率和实际不同帧数分别列出；放大预览保留像素边缘。'}
+if(M.pixel_art){document.querySelector('h1').textContent='小狗指针测试';document.querySelector('main > p').textContent='默认按实际48px显示。切换尺寸查看对应效果，点击“在下方试用”体验指针。'}
 function source(s,n,frame){return `frames/${s.id}-${n}-${frame}.png?v=${M.asset_revision}`}
-function artSize(s){return s.pixel_art&&M.sizes.includes(s.native_pixel_size)?s.native_pixel_size:128}
+function artSize(s){return size}
 function cursor(s,frame){const [x,y]=s.hotspots[size];return `url("${source(s,size,frame)}") ${x} ${y}, default`}
 function timing(s){const a=s.animation_stats_by_size?.[size]||s;if(!s.animated)return '静态 · 1 张不同帧';const fmt=n=>Number(n.toFixed(1));return a.peak_fps===undefined?`${s.frame_count} 张导出帧`:`动作峰值 ${fmt(a.peak_fps)} FPS · 全循环平均 ${fmt(a.visual_fps)} FPS · ${a.unique_frame_count} 张不同帧`}
 function update(s,frame,force=false){
@@ -51,7 +62,7 @@ for(const s of M.states){
 document.querySelector('#state').value=selected;
 preload(size).then(()=>{const epoch=performance.now();function animate(now){for(const s of M.states)if(s.animated)update(s,frameAt(s,now-epoch));requestAnimationFrame(animate)}requestAnimationFrame(animate)});
 document.querySelector('#state').onchange=e=>{selected=e.target.value;const s=M.states.find(s=>s.id===selected);update(s,active[s.id],true)};
-document.querySelector('#size').onchange=async e=>{const requested=+e.target.value;await preload(requested);if(+document.querySelector('#size').value!==requested)return;size=requested;M.states.forEach(s=>update(s,active[s.id],true))};
+document.querySelector('#size').onchange=async e=>{const requested=+e.target.value;await preload(requested);if(+document.querySelector('#size').value!==requested)return;size=requested;document.documentElement.style.setProperty('--cursor-preview-size',size+'px');M.states.forEach(s=>update(s,active[s.id],true))};
 document.querySelector('#background').onclick=()=>document.body.classList.toggle('dark');
 document.querySelector('#hotspots').onclick=e=>{document.body.classList.toggle('show-hotspots');e.target.setAttribute('aria-pressed',document.body.classList.contains('show-hotspots'))};
 document.querySelectorAll('.target').forEach(b=>b.onclick=()=>document.querySelector('#hits').textContent=`已点中 ${++hits} 次`);

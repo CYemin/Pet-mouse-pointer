@@ -1,0 +1,4 @@
+interface:
+  display_name: "像素宠物鼠标指针"
+  short_description: "从默认动画制作多配色指针，生成 48px 试用页并验收三系统安装包"
+  default_prompt: "请用 $pet-cursor-theme 制作像素宠物鼠标指针，先确认外形、点击点和循环动作，再扩展状态和配色，生成离线试用页并核对三系统源包。"

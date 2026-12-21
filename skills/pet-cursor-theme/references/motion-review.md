@@ -1,15 +1,12 @@
-# Review animation stability
+# 动画复查与重影定位
 
-Run this review after each finished theme and after artwork, crop, landmark or timing changes. Do not infer motion quality from FPS, different-frame counts or native cursor loading.
+从 skill 目录运行 `python scripts/verify_cursor_motion.py OUTPUT`。在输出主题的 `motion-review/` 中打开对应状态的原速、四分之一速 GIF 和逐帧图。用 48px 看手势能否读懂，用整数倍放大查看眼睑、轮廓与热点；在深浅底色上各看一次。同一状态分别查看宠物动作和带功能符号的成品。
 
-`python scripts/verify_cursor_motion.py OUTPUT` reads the exported manifest and frames. It compares adjacent displayed frames, including the wrap from the final displayed frame back to the first, and writes `OUTPUT/motion-review/automatic-report.json` plus visual evidence. Treat estimated translations and scale changes as candidates for inspection, not as proof of a defect or of stability: blinking, moving paws, floating letters and fur all change image measurements.
+**循环接缝。** 按实际播放序列看相邻帧，包括末帧回首帧。叠图时保留光标坐标，先盯住鼻缘或符号交点，再看相对稳定的眼窝和嘴缘。热点停住但整个头忽大忽小时，查裁切框和缩放比例。哈士奇抬爪时曾把深色肉垫误判为鼻尖，导致整头跳动；遇到这种单帧突跳，回到口鼻区域重标接触像素，再检查相邻帧及其他尺寸。
 
-The helper also exports every displayed frame on light/dark sequence sheets, including the loop return, and normal-speed and quarter-speed GIFs for every state at48px and96px. Use those artifacts to review unflagged frames as well as candidates.
+**交付的 Windows ANI 出现重影时**，按出现问题的角色和尺寸提取证据。以水平缩放为例：
 
-Visually inspect every state's full sequence at native size (48px for the pixel theme) and at an integer enlargement such as96px. Watch normal playback and slowed playback on both light and dark backgrounds. In flagged or uncertain transitions, compare the two frames side by side and in an overlay. Also inspect loop closure; it can jump even when all intermediate frames look smooth.
-
-The visible click feature must stay fixed: foremost nose edge, pencil tip, arrow intersection, insertion-line center or crosshair center. Separately follow stable body features such as the eye socket, muzzle contour and harness buckle. A head that shifts several native pixels around an unchanged hotspot is still jitter. A whole head suddenly changing size or a single bad pose appearing for one frame also fails. Deliberate tilts, breathing, eyelid motion, ear movement and wind-blown fur should read as continuous purposeful motion, not a sudden placement change.
-
-For a defect, identify state and displayed frame transition before editing. Check the source crop and measured landmark first. Fix incorrect registration without moving the intended contact point. If alignment is correct but the generated anatomy or scale is inconsistent, use image generation to repair the affected artwork rather than claiming the jitter is intentional. Re-export, review every affected transition and its neighbors, including wrap, and rerun native validation. A change to a shared compiler or registration rule requires review of all states it changes.
-
-Write `OUTPUT/motion-review/visual-review.json` with the reviewed asset revision, sizes, backgrounds, frame/transition coverage, candidate decisions, remaining issues and final status. Only record `passed` after visual review finds no severe unintended jumps. Keep mild texture drift distinct from severe positional jitter and disclose any residual visible limitation. Include the report with the package. If any state remains unreviewed, record that gap instead of claiming the full theme passed.
+1. 从实际交付 ZIP 中取出该尺寸的 `size-we.ani`，与构建输出比对。若版本不同，先定位用户实际拿到的文件。
+2. 解出 ANI 的内嵌 CUR，按播放序列映射到 PNG 母版。对项目的 32 位 DIB，逐像素比较 RGBA，并核对 AND 遮罩中的透明位与母版 alpha；解码时处理自底向上的行序和遮罩行填充。记录首个有差异的角色、尺寸及帧号。
+3. 取静止姿势和摆幅最大的姿势，各做一个同尺寸、同热点的静态 CUR 对照。母版已有双边时，查看旧耳缘、毛束描边及前后遮挡；母版正常而解码结果有差异时，修编码、遮罩或打包路径；文件一致、静态显示正常而播放时才出现时，再查帧序、时长和实际桌面播放。
+4. 修后复查该段动作、循环接缝和重新打出的 ZIP。以版本、角色、尺寸、背景和帧号记录现象。自动报告用于筛选可疑帧，人工复查过的项目和仍待桌面复现的现象分别记录。

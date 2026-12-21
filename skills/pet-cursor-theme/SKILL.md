@@ -1,60 +1,30 @@
 ---
 name: pet-cursor-theme
-description: Create pet cursor artwork, Windows CUR/ANI themes and macOS Mousecape exports, including coat variants, anchored hotspots, animation review, previews and installation collections.
+description: 制作、修订或批量换色像素宠物鼠标指针，审核循环动画与热点，生成 48px 离线试用页，导出 Windows、macOS、银河麒麟与统信 UOS 主题，并校验跨系统安装包。适合从授权形象或已有透明帧开始制作。
 ---
 
-# Pet cursor theme
+# 像素宠物鼠标指针
 
-Create a usable Windows mouse scheme that looks like the user's own pet. Default to the complete 17-role scheme unless the user asks for samples or a smaller set. A theme is finished when the files, hotspots, role mapping, preview, installation and restoration instructions are present and verified to the extent the environment permits.
+先确认动物的身份特征、侧面朝向、点击部位和交付平台。已有明确要求时沿用。优先从一款代表配色和默认循环开始，确认关键帧后再扩状态和配色。全部命令在本 Skill 目录运行，使用 Python 3.11 及以上版本。
 
-## Establish the character and pointing geometry
+## 先做一只
 
-Inspect the supplied photo; identify a few distinguishing features (markings, ear folds, muzzle shape). Use the available image generation tool for the artwork, preserving transparency. A pet photo is identity reference, not necessarily the final rendering style. Generate the style the user actually requests rather than defaulting to detailed fur portraits.
+1. 阅读[七个审核关口](references/production-gates.md)。在 32px、48px 检查耳型、口鼻比例、虹膜、高光与轮廓，明确接触点。犬类通常用鼻尖，其他动物可用爪尖、喙尖或手中物件的尖端。手写用笔尖。记录本次例外。
+2. 按[像素动画](references/pixel-animation.md)画张眼、半闭、闭眼和恢复，以及耳摆极值。短毛犬只动耳朵和眼睛。长毛犬增加从发根向发梢传递的摆动，毛束自然抬起、弯曲、回落。鼻尖和头骨保持稳定。
+3. 补过渡并首尾连播。依据[动作复查](references/motion-review.md)检查原速、慢放、每对相邻帧和深浅背景。默认循环存在晃动、裁切、糊边或毛束断裂时，先回到源帧修复。
+4. 复用每一时刻的完整动物，只叠加状态图标。图标与眼睛、耳尖、胸毛之间留出可辨间隙。手写需要叼笔时，只改事先划定的嘴部区域。依照[状态和配置](references/configuration.md)编排 17 个角色，默认保持同一接触点，手写除外。
+5. 按[配色衍生](references/coat-variants.md)先做一个变体，核对分区、轮廓、时间轴及热点。每档尺寸直接读取已确认的原画，避免往返缩放。像素图使用最近邻、二值透明和动作内统一的调色板。
 
-For a new visual direction, a small static sample or the normal/link pair is usually enough to settle it. Reuse already approved artwork and preferences. Do not repeatedly request confirmation after the user has approved a direction.
+## 编译与试用
 
-When the user chooses pixel art, redraw a simple small-grid character rather than applying a mosaic filter to a detailed portrait. Compile with `pixel_art: true`, `native_pixel_size: 48`, `pixel_alpha_threshold: 128` and optionally `pixel_palette_colors: 16`. This uses nearest-neighbour resizing and one undithered palette across each state's frames; preserve pixel edges in the browser too. A48px native design scales most evenly to96px.
+使用 [README 中的命令](README.md)设置工作目录。先编译并检查原生输出，再做离线试用。编译、预览和单测均不要求启用系统指针。
 
-Design for actual cursor size. At48px, keep the main head roughly30–36px wide, use a clear black open-eye cluster with a white glint and a distinct eyebrow, and simplify fur into broad colour clusters. Oversized operation symbols shrink the pet until its eyes become indistinct. Prefer compact marks, then inspect the compiled48px pixels on both backgrounds; a detailed source preview alone does not prove readability.
+- [Windows 编译器](scripts/build_complete_theme.py)生成五档 CUR / ANI。Windows 上执行 `python scripts/verify_complete_theme.py output/sample` 进行原生加载和绘制检查。另看 [Win7 与恢复说明](references/windows-customer-guide.md)。
+- [通用试用页](references/normal-trial.md)按名称和配色平铺头像，单击切换，移入即体验。指针和头像均为 48px。只展示指定主题和允许展示的参考图。试用页不随安装包自动发布。
+- [跨平台导出](references/release-packaging.md)覆盖 [Mousecape 五档与双倍率](references/macOS.md)和 [Xcursor](scripts/build_kylin_theme.py)。逐角色检查时长、热点和实际解码像素。源包、试用页和最终包必须来自同一版帧。
 
-For nose-first pointers, show a largely side-on head with the nose protruding toward the upper left. The foremost visible nose edge must coincide with the actual click hotspot. Ears and ruff trail behind; a front-facing avatar with an invisible hotspot makes users guess where a click lands. If the animal's anatomy needs another design, choose an equally obvious contact point with the user.
+## 交付与发布
 
-## Design distinct actions
+先阅读[统一打包与验收](references/normal-release.md)和[机器校验策略](references/normal-release-policy.json)。使用 `prepare_platform_sources.py` 整理三系统源包，核对后由 `package_normal_release.py` 统一打包、`verify_normal_release.py` 独立验收。只有获得明确发布授权时才可通过 `release_normal_release.py` 启动接入校验的传输脚本。文件、依赖、模板或报告发生变化须重新验收。
 
-Keep the identity and style consistent, but let each function change the animal's expression or pose. Examples: puzzled head tilt for Help; chin resting on paws for Wait; concentrated squint for Crosshair; looking away and a raised paw for No; pulling a rope for resizing. Do not simply paste every status symbol onto the same neutral face.
-
-Retain clear operation marks for text, precision, resizing and move. Their hotspot is the insertion-line center, crosshair center or arrow intersection. Handwriting uses the pencil tip. Dynamic point-select frames keep the same nose contact point while eyes/ears/cheeks move. Animation should leave the contact point stationary.
-
-Judge functional arrows at actual48px. When a small raster arrow loses its heads, extract a clearer mark from the original source before shrinking it; enlarging an already damaged48px crop may retain an unreadable shape. The optional `operation_mark` composition layer provides larger, fixed brown/cream arrows beside the pet, with separate layout and contact geometry; see [configuration](references/configuration.md#larger-operation-arrows). Its example extraction presets need remeasurement for other source layouts.
-
-When the user requests animated operation states, keep the operation geometry fixed while animating the pet's eyes, ears, fur or paws. All17roles can use ANI. Measure each frame's marker or nose from the actual source rectangle, because generated sheets can have uneven spacing. Preserve already approved states when revising the rest. Rebuilding a static role as animated must remove its superseded CUR files from the deliverable.
-
-The Windows role list and configurable source format are in [references/configuration.md](references/configuration.md). Use one image generation call per distinct state asset; a state's animation can be a sprite sheet with a known grid. Save prompts and generated assets in the working project. Do not include a user's original photos in a public repository by default.
-
-When extending an approved theme into other coat colors, preserve its actions and contact geometry. Settle a color master, then edit each state sheet using the original sheet as the geometry target and the approved master as the color reference. Protect eyes, nose, tongue, accessories and operation marks from fur-color changes. Keep merle patches attached to consistent anatomical locations across frames. Read [coat variants](references/coat-variants.md) for the catalog and optional registration helper; its alignment estimates still require visual checks.
-
-If animation feels choppy, increase meaningful intermediate drawings as well as playback cadence. Twelve distinct frames with3-tick ANI transitions give20fps action segments, while intentional resting holds remain longer. Report real unique-frame counts and distinguish active transition peaks from whole-loop average visual FPS; duplicating a few pictures does not create smoother animation. Inspect native-size motion for jitter and keep the nose anchored across every frame.
-
-## Compile and verify
-
-1. Save a config with reviewed per-frame landmarks. Landmarks refer to the source cell before compiler alignment; do not assume the generator obeyed requested coordinates.
-2. Run `python PATH_TO_SKILL/scripts/build_complete_theme.py --config CONFIG --output OUTPUT --root PROJECT_ROOT`. It compiles five sizes, per-role CUR or ANI files, a 17-state overview, an interactive preview, reversible installation scripts and double-click install/restore launchers. Current install launchers use 48px and open the Windows Pointers page; advanced sizes are selected through `install-theme.ps1 -Size`. `PROJECT_ROOT` resolves the config's relative source image paths. Templates and installation helpers are loaded from the skill's own scripts directory, so an independent project does not need to copy them.
-3. Inspect the overview at real cursor sizes on light and dark backgrounds. Correct missing directions, indistinguishable states, clipped artwork and vague click points. Adjust incorrect source landmarks and rebuild; do not shift the actual clicking point arbitrarily to accommodate a bad picture.
-   If palette quantization merges a pink tongue, a green harness or a small eye glint into the coat, increase the palette budget and recheck actual48px output.16colors is a starting point, not a reason to erase identifying details. `verify_pixel_quality.py OUTPUT` checks the configured per-state budget, binary alpha and the complete animated example's independent frames and cadence.
-4. After every build or revision, inspect **every displayed animation transition, including last-to-first**, for severe jitter or offsets before packaging. Run `python scripts/verify_cursor_motion.py OUTPUT` to produce review candidates and overlays, then visually review all states at their real native size and an integer enlargement, at normal and slowed playback. Check the visible nose/operation mark and stable head, eye-socket and chest features; an opaque fixed hotspot alone does not establish stable artwork. Distinguish intended blinking, fur/ear movement, question-mark scaling and sleep poses from accidental translation, scale jumps or one-frame pops. Correct bad registration at the source landmarks; redraw incoherent artwork when needed. Rebuild and repeat the affected motion checks plus native validation. Record actual reviewed states, transitions and unresolved limitations in `motion-review/visual-review.json`; never present the automatic heuristic report alone as a passed visual review. See [motion review](references/motion-review.md).
-5. On Windows run `python scripts/verify_complete_theme.py OUTPUT`. This checks every embedded frame and role's hotspot plus native loading/drawing. It does not apply the scheme. Off Windows, state that native validation remains pending; do not claim it passed.
-6. Parse the generated PowerShell scripts and run installation with `-WhatIf`; the CMD launchers accept `--check` for this dry-run mode without pausing. Test Chinese paths, spaces and exit codes. Applying a theme is a separate user-requested action. The installer backs up changed cursor values before writing them; restoration retains backups and installed files. Repeated Apply should keep the pre-theme restore baseline while this theme remains active, so the Restore launcher returns to the original scheme.
-
-Use fixed-size ANI files as the compatible baseline. Multi-size CUR frames within ANI were rejected by the native loader in this project's tested configuration, even though static multi-size CURs loaded. Do not promise cross-DPI behavior from container structure alone.
-
-## Deliver
-
-For platform exports, whole-catalog or breed collections, and repository documentation, read [release and platform packaging](references/release-packaging.md). Export macOS files from the same reviewed PNG frames; retain the distinction between format validation and native Mac testing. Build catalog illustrations from actual shipped frames rather than regenerated lookalikes.
-
-Measure short-muzzled breeds independently: a terrier nose can sit below the upper 45% of a round face. A shepherd-specific height fallback can crop the muzzle away. Inspect the selected nose cluster and raised paws in every frame; do not reuse an anatomical threshold blindly.
-
-Nose color and pose also matter: a chocolate nose may fail an achromatic dark-pixel mask, and a lifted dark paw pad may be selected ahead of the real nose. Inspect the affected source cells, use a source-specific muzzle region or annotated landmarks, and retain the rule for unaffected art. Rebuild and review all affected transitions and loop closure at native sizes; an opaque hotspot alone does not prove stable registration.
-
-Provide the complete theme ZIP, a readable preview, installation/recovery instructions, source prompts and the validation report. Distinguish structural/native checks from actual desktop installation, click feel and multi-monitor testing. Be explicit about any visible animation texture drift or untested compatibility. Do not publish, push to a remote repository, or change system cursors merely because a local package is ready.
-
-Dependencies: Python 3.10+, Pillow12.3+; Windows is required for native validation and applying the scheme. Image generation depends on the host's available tool and any associated service conditions; this skill does not bundle a model or API credentials.
+只提交明确批准的文件。排除未授权参考图、试用数据、草稿、本地路径、凭据与带绝对路径的验收报告。分别记录自动检查、人工视觉审查、真实桌面实装、用户确认和发布状态。

@@ -1,4 +1,4 @@
-﻿# Keep this entire file compatible with Windows PowerShell 2.0 / .NET 3.5.
+# Keep this entire file compatible with Windows PowerShell 2.0 / .NET 3.5.
 param(
     [ValidateSet('install-theme.ps1','restore-theme.ps1','resize-current.ps1','install-catalog.ps1','install-collection.ps1')]
     [string]$Script,

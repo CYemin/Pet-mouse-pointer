@@ -1,26 +1,48 @@
-# Pet Cursor Theme
+# 制作自己的像素宠物指针
 
-将自己的宠物照片制作成有表情、有动作、能安装和恢复的 Windows 鼠标指针主题。
+[开始使用 Skill](SKILL.md) · [七个审核关口](references/production-gates.md) · [动作与配色](references/pixel-animation.md) · [离线试用](references/normal-trial.md) · [正式发布](references/normal-release.md)
 
-本 Skill 随 [Pet-mouse-pointer](https://github.com/CYemin/Pet-mouse-pointer) 发布。当前案例为11种狗狗、37款配色：喜乐蒂7、金毛4、比熊3、泰迪3、柯基3、瑞牧3、哈士奇3、西高地1、博美3、边牧3、柴犬4。每套Windows主题覆盖17状态、五档尺寸。也支持从同一复查帧导出macOS Mousecape测试包、整套与单犬种合集。详见[平台与发布](references/release-packaging.md)。
+可以把本目录完整复制到支持 Skills 的工具中，也可以直接从本目录运行脚本。保留 scripts、references 和 assets 的相对位置。Python 3.11 起可用。普通制作依赖 Pillow 与 NumPy。Windows 专用的安装逻辑测试还需要 Windows PowerShell 和 PowerShell 7。
 
-## 使用
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s scripts -p "test_*.py" -v
+```
 
-1. 将本文件夹作为 Skill 放到支持 `SKILL.md` 的客户端技能目录，保留 `scripts/`、`references/`、`assets/` 与 `requirements.txt`，按客户端方式启用。
-2. 提供自己的宠物照片，描述想要的风格。生成服务由客户端提供，本仓库不包含图像模型或密钥。
-3. 按 Skill 制作素材并标注热点；配置格式见 `references/configuration.md`。
-4. 使用 Python 3.10+、Pillow 编译；逐帧检查全部动画和首尾衔接，再通过 Windows 原生验证后交付完整主题包。
+想先试一遍编译和打包，可使用随附的几何色块夹具。测试在临时目录内生成 17 个角色、三份源包和交付样本，不需要下载工具，不改系统设置。测试里的模拟工具仅用于结构验证。
 
-所有脚本位于 `scripts/`。图片生成需要宿主可用的图像生成工具；Python/Pillow 只负责素材分帧、缩放和 CUR/ANI 编码。Windows API 用于验证与用户主动应用主题。
+```sh
+python -m unittest discover -s scripts -p "test_platform_sources.py" -v
+```
 
-毛色扩展流程见 [coat-variants.md](references/coat-variants.md)。功能箭头模板放在 `assets/operation-marks-v1/`，用于清楚呈现缩放、移动和候选选择；与宠物分开放置，保持点击点固定。
+## 从透明帧开始
 
-每次制作或修改后，运行 `python scripts/verify_cursor_motion.py OUTPUT`，结合正常速度、慢放及相邻帧叠图检查严重抖动、热点漂移和突然缩放。自动检测只提供复查线索，交付前须完成[逐帧视觉检查](references/motion-review.md)并保存报告。
+准备 `art/theme.json` 和透明帧表，按[配置说明](references/configuration.md)填入 17 个状态、每帧接触点与时序。下文 sample 是自选的英文主题目录名。每次修改使用新的输出目录。
 
-编译后的主题包提供 `安装鼠标主题.cmd`（默认48px，完成后打开指针方案页）和 `恢复原鼠标.cmd`。高级尺寸通过install-theme.ps1指定。完整解压后双击使用，无需Python或管理员权限。合集先检查全部目标，再保存各款方案，最后一套生效。macOS入口仅批量导入.cape，需在Mousecape选择主题后Apply；格式和像素已验证，Mac真机兼容性仍待测。
+```sh
+python scripts/build_complete_theme.py --config art/theme.json --root art --output output/sample
+python scripts/verify_cursor_motion.py output/sample
+python scripts/build_cursor_test.py --output output/trial output/sample
+```
 
-## 许可与隐私
+双击 `output/trial/通用指针测试.html`，试点饼干、选择文字、绘画、拖放和缩放。多款并排或添加参考图的做法见[测试页规范](references/normal-trial.md)。在 Windows 上还应执行 `python scripts/verify_complete_theme.py output/sample`。此步骤验证原生加载和绘制，实际安装与恢复需另在目标桌面确认。
 
-代码采用 MIT。用户照片、参考图及生成素材不自动继承代码许可证；使用者须分别确认素材来源及生成服务条款。本代码包不包含开发用户的原始照片或宠物图像。
+## 生成三系统交付包
 
-自动化验证不能替代真实桌面应用、不同 DPI、多屏和操作手感测试。请保留备份，再应用主题。
+先核对[平台差异](references/release-packaging.md)。自行准备 [Mousecape](https://github.com/alexzielenski/Mousecape/releases) 对应版本，在 tools 目录放置 `Mousecape_1813.zip` 和该版本原始许可 `Mousecape-LICENSE.txt`，确认允许当前分发用途。仓库未将第三方工具改为 MIT 许可。
+
+```sh
+python scripts/prepare_platform_sources.py output/sample --tools tools --output output/sources
+```
+
+核对 sources 中的 Windows.zip、macOS.zip、Xcursor.zip 和 input.json。每款的中文名称按「种类 · 配色」填写。批量制作时合并已审核的 themes 数组，把相对路径改成相对于合并后清单的位置，保留对应的真实摘要。
+
+```sh
+python scripts/package_normal_release.py --spec output/sources/input.json --output output/delivery
+python scripts/verify_normal_release.py --require-report output/delivery/release-report.json
+python scripts/release_normal_release.py --report output/delivery/release-report.json
+```
+
+最后一行只重新核验和打印摘要。正式对外发布还要指定经授权、接入门禁的传输脚本。最终交付使用 single 下的单款、systems 下的系统合集或按品种和系统双视图整理的总包。Mac 单款不附应用程序，分发时请说明如何另取 Mousecape 及许可。清单和报告留作本地验收依据。
+
+[源码许可](LICENSE) · [六个操作图标的许可](assets/operation-marks-v1/LICENSE)

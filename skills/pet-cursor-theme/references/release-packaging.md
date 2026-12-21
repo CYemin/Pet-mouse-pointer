@@ -1,31 +1,13 @@
-# Catalog releases and platform packages
+# 平台导出与透明预览
 
-Use one catalog for gallery order, color names, download lists, collection selectors and validation counts. Include only current reviewed themes; exclude superseded artwork. Do not silently replace newer installed helpers with older compiler templates.
+以同一套复查过的透明 PNG 和状态清单为源，保存每个状态的角色、尺寸、热点、播放次序和停留时间。以用户实际下载的包为单位验证。
 
-## This repository's gallery convention
+| 目标 | 导出与验收 |
+| --- | --- |
+| Windows CUR / ANI | 静态角色查 CUR，动画角色查 ANI 的内嵌帧、热点和时序。用 [verify_complete_theme.py](../scripts/verify_complete_theme.py) 在 Windows 检查实际加载与绘制。安装、恢复和不同 DPI 下的操作手感需在相应环境另测。 |
+| macOS Mousecape | 用 [build_macos_theme.py](../scripts/build_macos_theme.py) 从含 `manifest.json` 和 `frames/` 的主题目录导出，再用 [verify_macos_theme.py](../scripts/verify_macos_theme.py) 检查。核对 Arrow/ArrowS 和 IBeam/IBeamS。该导出器最多使用 24 个等时帧；遇到采样，检查短眨眼等关键姿势是否保留，并核对循环总时长。 |
+| 麒麟 / 统信 Xcursor | 当目标包含 Xcursor 时，用 [build_kylin_theme.py](../scripts/build_kylin_theme.py)按角色写出各尺寸的像素、热点和毫秒帧延时，解包核对 `index.theme`、`cursors/` 及角色名称。统信 UOS V20、V25 的主题识别、动作播放和应用内切换仍需相应桌面实装验收。 |
 
-For Pet-mouse-pointer, show eleven breeds at the beginning of README, in this order: 喜乐蒂 / 金毛 / 比熊 / 泰迪 / 柯基 / 瑞牧 / 哈士奇 / 西高地 / 博美 / 边牧 / 柴犬. Use one representative color each. Follow with all coat colors, one breed per row, then animated examples covering every breed and color. This is a project-specific convention; preserve a different user's requested ordering elsewhere. Derive pictures from the actual exported frames, preserve nearest-neighbor scaling and original timing, and verify every local image/download target.
+**README 动图。** 从实际发布的 RGBA 帧按播放顺序取图，将透明像素映射到预留的 GIF 调色板索引，保留每帧时长和循环。以帧间清除背景的方式导出活动轮廓，解码后在深浅背景上比对透明边缘和帧间残留，再核对总时长。浅底预览看起来干净的 GIF，在深底上仍可能露出整块底色。
 
-## Windows
-
-For the current Pet-mouse-pointer README, use red-merle Sheltie as the representative, retain the normal-state examples for every coat color, and add other actual animated states for every breed. The standalone playground and its offline downloads were removed at the maintainer's request; link directly to single-theme archives and platform collections. Preserve preview files needed by installed theme packages.
-
-Package each theme and collections containing all themes or one breed. A batch launcher must preflight every target and expose `--check` / `-WhatIf` without changing settings. Register each style as a saved scheme; only one can be active. Describe which theme is active after the batch (the last installed). Stop on the first failure and report partial progress. Preserve the original restore baseline across consecutive project themes. Keep a restore launcher in the collection and single-theme package. Test Chinese/spaced paths, both invalid and valid selection, missing assets, PowerShell parsing and dry runs. Native artwork checks do not constitute desktop application testing.
-
-Current packaged launchers default to 48px and open the Windows Pointers page. Advanced installation supports 32/48/64/96/128px. Follow the actual shipped helper behavior when writing instructions.
-
-Ship `当前指针改为Npx.cmd` shortcuts for 32/48/64/96/128px. All size shortcuts use `resize-current.ps1`, which recognizes an installed pet scheme and locates only its source folder. It does not require every other breed folder or install any other style. Unknown scheme, missing current source, duplicate matches or non-pet active pointers must stop without a fallback. Installation of collections remains a separate action; never route a size shortcut to a batch installer. Compatibility shortcuts for old “全部狗狗改为Npx” filenames must also invoke current-only resizing. A small add-on can replace old shortcuts in an existing extracted collection; keep needed current theme source files next to it. Test the partial-install case explicitly with unrelated missing installers.
-
-The current project uses Chinese scheme names in the exact form `品种 · 颜色`, including Sheltie and Golden Retriever. Do not append Pixel, animation/profile descriptions or a size number. Sizes remain installer options and file metadata. macOS CapeName follows the same label; identifiers and filenames may retain stable internal slugs. Changing package metadata does not rename schemes already installed on a user's machine.
-
-## macOS
-
-Use `scripts/build_macos_theme.py` with built Windows theme directories that include `frames/` and manifests, then `scripts/verify_macos_theme.py`. Read [macOS format and testing limits](macOS.md). The exporter provides 32pt/48pt capes with 1x/2x strips, maps 13 source actions to 19 Mac entries and records omitted Windows roles. Mousecape accepts at most 24 equally timed frames; record exact timing expansion versus sampling. Test every embedded pixel, frame order, alpha, hotspot and loop duration against the reviewed source.
-
-Offer whole-catalog and per-breed Mac archives. A double-click `.command` may batch-open capes in an already installed Mousecape; clearly call this **import**, and instruct the user to select a cape and Apply. Do not claim it installs Mousecape or applies multiple themes simultaneously. Verify command syntax and preserve the executable ZIP mode. Do not bypass Gatekeeper or modify login helpers. When working on Windows, mark Mac import/application and Retina/multi-monitor behavior as pending real-device testing.
-
-Include both legacy Arrow/IBeam and macOS26+ ArrowS/IBeamS names with identical image strips, frame timing and hotspots. A valid plist containing only legacy keys can still show stock arrows on a newer Mac. Test literal platform keys independently of the exporter mapping, and reject missing aliases even when archive hashes match. Distinguish package verification from a real Mac retest; repeated imports may create same-name copies, so document removal of the old matching theme before import/Apply.
-
-## Publication
-
-Keep release files below the remote host's size limit, validate ZIP CRC and SHA-256, and strip private local paths and photos. Publish only when requested. Update skill sources and downloadable skill archive together. Verify the pushed commit and the public README after upload; do not claim a local commit was published.
+**图鉴与宣传图。** 从发布清单读取款式和预览，直接放入成品 PNG，以最近邻整数倍放大。背景、接触阴影与表面反光各用独立图层，文字避开宠物及操作符号。同款的展示名、预览和下载指向同一发布条目。

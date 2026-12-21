@@ -1,6 +1,7 @@
 """Regression: uneven sprite spacing must not leak a neighboring frame."""
 import unittest
 from pathlib import Path
+from pixel_data import pixels_of
 from PIL import Image,ImageDraw
 from build_complete_theme import prepare
 
@@ -21,7 +22,7 @@ class ExplicitSpriteRectTests(unittest.TestCase):
               'source_rects':[[0,0,120,100],[120,0,200,100]],
               'landmark_units':'pixels','landmarks':[[30,20],[20,20]]}
         frames,anchor,_=prepare(spec)
-        self.assertFalse(any(r>100 and b<50 and a>0 for r,g,b,a in frames[1].get_flattened_data()),
+        self.assertFalse(any(r>100 and b<50 and a>0 for r,g,b,a in pixels_of(frames[1])),
                          'Uniform slicing leaks the red neighbor into frame 2')
         self.assertEqual(frames[0].getpixel(anchor),(220,0,0,255))
         self.assertEqual(frames[1].getpixel(anchor),(0,80,220,255))

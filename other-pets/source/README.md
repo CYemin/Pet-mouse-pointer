@@ -1,5 +1,5 @@
-# 构建当前24款
+# 早期 24 款普通版
 
-`python -m pip install Pillow numpy` 后运行 `python rebuild.py`。
+如需重建新版的 24 款普通版和 24 款圣诞版，请使用 [edition-48](../edition-48/)。
 
-frames/ 中按款保存已定稿的逐帧透明PNG、热点、时间轴和安装脚本；重建按原尺寸逐帧编译，不重新生成画面。`scripts/build_macos_theme.py` 与 `scripts/build_kylin_theme.py` 提供跨系统导出。以这些快照为当前发布来源。
+保留本目录供旧版复现。安装 Pillow 和 numpy 后运行 `python rebuild.py`。frames/ 存放旧版五档透明帧、点击坐标、时间轴和安装脚本。新版也会使用 scripts/ 中的格式导出函数。

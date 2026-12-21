@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "normal-pet-release-v1",
+  "views": ["01_按犬种分类（犬种→系统→颜色）", "02_按系统分类_{breed_count}种全套{theme_count}款（系统→犬种→颜色）"],
+  "systems": ["Windows", "macOS", "银河麒麟_统信UOS通用"],
+  "suffixes": {"Windows": "Windows", "macOS": "macOS", "银河麒麟_统信UOS通用": "麒麟"},
+  "sizes": [32, 48, 64, 96, 128],
+  "default_windows_size": 48,
+  "windows_entries": ["01 安装鼠标主题.cmd", "02 修改指针大小.cmd", "03 恢复原鼠标.cmd"],
+  "windows_runtime": ["install-theme.ps1", "restore-theme.ps1", "resize-current.ps1", "windows-entry.ps1", "windows7-theme.ps1", "cursor-size-sync.ps1", "cursor-size-sync.cs"],
+  "windows_roles": ["Arrow", "Help", "AppStarting", "Wait", "Crosshair", "IBeam", "NWPen", "No", "SizeNS", "SizeWE", "SizeNWSE", "SizeNESW", "SizeAll", "UpArrow", "Hand", "Pin", "Person"],
+  "mac_required_aliases": ["com.apple.coregraphics.Arrow", "com.apple.coregraphics.ArrowS", "com.apple.cursor.40", "com.apple.cursor.4", "com.apple.coregraphics.Wait", "com.apple.cursor.7", "com.apple.cursor.8", "com.apple.coregraphics.IBeam", "com.apple.coregraphics.IBeamS", "com.apple.cursor.3", "com.apple.cursor.23", "com.apple.cursor.32", "com.apple.cursor.19", "com.apple.cursor.28", "com.apple.cursor.34", "com.apple.cursor.30", "com.apple.coregraphics.Move", "com.apple.cursor.2", "com.apple.cursor.13"],
+  "linux_required_names": ["left_ptr", "question_arrow", "left_ptr_watch", "watch", "crosshair", "xterm", "pencil", "not-allowed", "sb_v_double_arrow", "sb_h_double_arrow", "nwse-resize", "nesw-resize", "fleur", "center_ptr", "hand2", "pet-pin", "pet-person"],
+  "os_guides": {"Windows": ["Windows安装说明.txt"], "macOS": ["macOS安装说明.txt"], "银河麒麟_统信UOS通用": ["银河麒麟安装说明.txt", "统信UOS安装说明.txt"]},
+  "mac_tools": ["Mousecape_1813.zip", "Mousecape-LICENSE.txt"],
+  "required_checks": ["dual_views", "chinese_names", "system_guides", "mac_tool_and_license", "windows_numbered_entries", "windows_theme_runtime", "default48_current_only_resize", "five_sizes_and_roles", "mac_aliases", "linux_theme", "approved_material_bytes", "views_identical", "derived_packages_match", "source_hashes", "final_artifact_hashes"]
+}

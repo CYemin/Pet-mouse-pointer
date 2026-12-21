@@ -10,8 +10,10 @@ from PIL import Image
 
 OUT=Path(sys.argv[1] if len(sys.argv)>1 else 'output/pet-handdrawn-complete').resolve()
 manifest=json.loads((OUT/'manifest.json').read_text(encoding='utf-8'))
-assert len(manifest['states'])==17
-assert len({s['role'] for s in manifest['states']})==17
+expected_roles=1 if '--default-only' in sys.argv[2:] else 17
+assert len(manifest['states'])==expected_roles
+assert len({s['role'] for s in manifest['states']})==expected_roles
+if expected_roles==1:assert manifest['states'][0]['role']=='Arrow'
 user=c.WinDLL('user32',use_last_error=True);gdi=c.WinDLL('gdi32',use_last_error=True)
 class ICONINFO(c.Structure):
     _fields_=[('fIcon',w.BOOL),('xHotspot',w.DWORD),('yHotspot',w.DWORD),('hbmMask',w.HBITMAP),('hbmColor',w.HBITMAP)]
@@ -108,7 +110,7 @@ for s in manifest['states']:
             assert image.mode=='RGBA' and image.size==(n,n)
             hot=tuple(s['hotspots'][str(n)])
             if image.getpixel(hot)[3]<50:warnings.append(f'{s["id"]}/{n}/{k}: hotspot on transparent edge; inspect manually')
-report={'status':'passed','roles':17,'files_checked':len(records),'embedded_cursor_frames_checked':frames,
+report={'status':'passed','roles':expected_roles,'files_checked':len(records),'embedded_cursor_frames_checked':frames,
  'all_native_loads_and_draws_passed':True,'hotspot_warnings':warnings,'system_settings_modified':False,
  'manual_checks_pending':['Windows desktop scheme installation and restoration','multiple monitors and DPI switching','user evaluation of likeness and click feel'],
  'checks':records}

@@ -136,7 +136,7 @@ def preview_page(name, variants):
             '<main>' + ''.join(cards) + '</main></html>')
 
 
-def build_theme(source, target):
+def build_theme(source, target, sizes=SIZES):
     source, target = Path(source), Path(target)
     manifest = json.loads((source / 'manifest.json').read_text(encoding='utf-8'))
     states = manifest['states']
@@ -147,7 +147,7 @@ def build_theme(source, target):
     slug = source.name
     variants, files = {}, {}
     timings = []
-    for size in SIZES:
+    for size in sizes:
         cursors, entries = {}, []
         for state in states:
             if state['role'] not in ROLE_MAP:
@@ -156,10 +156,10 @@ def build_theme(source, target):
             entries.append((cursor, timing))
             for key in ROLE_MAP[state['role']]:
                 cursors[key] = cursor
-            if size == SIZES[0]:
+            if size == sizes[0]:
                 timings.append(timing)
         variants[size] = entries
-        cape = dict(Author='CYemin', CapeName=name,
+        cape = dict(Author=manifest.get('author', 'Pet Cursor Theme'), CapeName=name,
                     CapeVersion=2.0, Cloud=False, Cursors=cursors, HiDPI=True,
                     Identifier=f'io.github.cyemin.pet-cursors.{slug}.{size}pt',
                     MinimumVersion=2.0, Version=2.0)
@@ -167,7 +167,7 @@ def build_theme(source, target):
     report = dict(status='structural-checks-passed', native_macos_tested=False,
                   system_settings_modified=False, name=name, theme=slug,
                   source_asset_revision=manifest.get('asset_revision'),
-                  sizes_points=list(SIZES), scales=[1, 2], source_roles_exported=len(ROLE_MAP),
+                  sizes_points=list(sizes), scales=[1, 2], source_roles_exported=len(ROLE_MAP),
                   mac_cursor_entries=len(cursors),
                   compatibility_aliases={key:ROLE_MAP[role][0] for role in ('Arrow','IBeam') for key in ROLE_MAP[role][1:]},
                   omitted_windows_roles=[r for r in roles if r not in ROLE_MAP],
@@ -187,27 +187,31 @@ def build_theme(source, target):
         '2. 在 Mousecape 主题列表中选中导入的主题，使用 Apply 应用。大号请选择 `48pt.cape` 结尾的文件。\n'
         '3. 恢复时使用 Mousecape 菜单 `Capes → Restore Defaults`；恢复后再删除本主题。\n'
         '4. 打开 `preview.html` 检查转换后的动画和点击点，无需 Python。\n\n'
-        '包含13种对应动作、19个Mac指针条目，含macOS26及更新系统的ArrowS／IBeamS兼容条目；常规32pt和大号48pt，每种含1×/2×图像。'
+        '包含13种对应动作、19个Mac指针条目，含macOS26及更新系统的ArrowS／IBeamS兼容条目；尺寸见所选文件名，每种含1×/2×图像。'
         '32pt在Retina上使用64像素图像，48pt使用96像素图像；图像从同一基准帧缩放以保持热点一致。\n\n'
         'Windows 的手写、候选、位置和人员选择没有直接对应条目，不导出。Mac额外的复制、别名、抓手、缩放等状态保留系统默认。'
         '具体App自绘指针可能不受主题影响。\n\n'
         '从旧版升级：先在Mousecape恢复默认并移除旧的同款主题，再重新导入本包.cape并Apply；不必移除其他品种。Mousecape可能将重复导入保留为同名副本；只下载ZIP不会更新已导入的主题。新版CapeVersion为2.0，包含19个条目。新条目与旧条目共用完整动画及热点。\n\n'
         'Mousecape最多接受24个等时帧：能精确展开的停留保持原节奏，其余按时间采样到24帧，总循环时长保持一致，部分短促动作可能被简化。'
         '每个状态的转换记录见 `verification.json`。\n\n'
-        '**验证范围：** 已完成plist、PNG、帧顺序、尺寸、透明度、热点、时长与压缩包检查。'
-        '当前制作环境为Windows，尚未在Mac导入或应用，不能承诺特定macOS版本、Intel/Apple Silicon、登录保持、多屏和Retina切换兼容性。'
-        'Mac实测步骤见合集的 `macOS.md`。\n', encoding='utf-8')
+        '请用配套脚本复核 plist、PNG、帧顺序、尺寸、透明度、热点、时长与压缩包。'
+        '导出过程不会在 Mac 上应用主题，请另行验证特定macOS版本、Intel/Apple Silicon、登录保持、多屏和Retina切换兼容性。'
+        'Mac 实测步骤见合集的 `macOS.md`。\n', encoding='utf-8')
     return report
 
 
 def build_collection(sources, output):
     output = Path(output)
+    if output.exists() and any(output.iterdir()):
+        raise ValueError("请使用空的导出目录，避免混入无关文件")
+    if len({Path(p).name for p in sources}) != len(sources):
+        raise ValueError("主题目录名重复")
     reports = [build_theme(source, output / Path(source).name) for source in sources]
     guide = ROOT / 'docs/macOS.md'
     if not guide.is_file():
         guide = ROOT / 'references/macOS.md'
     shutil.copy2(guide, output / 'macOS.md')
-    public_repo = ROOT if (ROOT / 'LICENSE').is_file() else ROOT / '.publish/Pet-mouse-pointer'
+    public_repo = ROOT
     for name in ('LICENSE', 'ASSETS.md'):
         if (public_repo / name).is_file():
             shutil.copy2(public_repo / name, output / name)
@@ -233,10 +237,7 @@ def build_collection(sources, output):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('themes', nargs='*', type=Path, help='Built Windows theme folders with frames/')
+    parser.add_argument('themes', nargs='+', type=Path, help='Built Windows theme folders with frames/')
     parser.add_argument('--output', type=Path, default=ROOT / 'output/pet-mouse-pointer-macos-test')
     args = parser.parse_args()
-    sources = args.themes or sorted(p.parent for p in (ROOT / 'output').glob('*/manifest.json')
-                                   if (p.parent / 'frames').is_dir() and
-                                   isinstance(json.loads(p.read_text(encoding='utf-8')).get('states'), list))
-    print(build_collection(sources, args.output))
+    print(build_collection(args.themes, args.output))

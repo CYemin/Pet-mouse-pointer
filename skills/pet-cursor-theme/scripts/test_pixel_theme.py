@@ -11,6 +11,7 @@ import unittest
 from unittest.mock import patch
 import uuid
 
+from pixel_data import pixels_of
 from PIL import Image
 import build_complete_theme as compiler
 
@@ -62,7 +63,7 @@ class PixelThemeTests(unittest.TestCase):
     def test_all_roles_export_without_new_colours_or_alpha_levels(self):
         out, manifest = self.build_fixture(pixel_art=True, native_pixel_size=48)
         self.assertEqual({state['role'] for state in manifest['states']}, set(compiler.ORDER))
-        palette = set(self.sheet.get_flattened_data())
+        palette = set(pixels_of(self.sheet))
         for state in manifest['states']:
             self.assertTrue(state['pixel_art'])
             self.assertEqual(state['native_pixel_size'], 48)
@@ -75,14 +76,14 @@ class PixelThemeTests(unittest.TestCase):
                 for index in range(2):
                     with Image.open(out / f'frames/{state["id"]}-{size}-{index}.png') as image:
                         self.assertEqual(image.size, (size, size))
-                        self.assertLessEqual(set(image.get_flattened_data()), palette)
+                        self.assertLessEqual(set(pixels_of(image)), palette)
                 data = (out / state['variants'][str(size)]).read_bytes()
                 self.assertEqual(data[:4], b'RIFF')
                 self.assertEqual(data[8:12], b'ACON')
                 rate = data.index(b'rate')
                 self.assertEqual(struct.unpack_from('<2I', data, rate + 8), (3, 3))
             with Image.open(out / f'frames/{state["id"]}-large.png') as large:
-                self.assertLessEqual(set(large.get_flattened_data()), palette)
+                self.assertLessEqual(set(pixels_of(large)), palette)
         preview = (out / 'preview.html').read_text(encoding='utf-8')
         self.assertNotIn('__MANIFEST__', preview)
         self.assertIn('image-rendering:pixelated', preview)
@@ -196,9 +197,9 @@ class PixelThemeTests(unittest.TestCase):
         frames = compiler.pixel_convert([frame, frame.transpose(Image.Transpose.FLIP_LEFT_RIGHT)], options)
         again = compiler.pixel_convert([frame, frame.transpose(Image.Transpose.FLIP_LEFT_RIGHT)], options)
         self.assertEqual([f.tobytes() for f in frames], [f.tobytes() for f in again])
-        palette = {p[:3] for f in frames for p in f.get_flattened_data() if p[3]}
+        palette = {p[:3] for f in frames for p in pixels_of(f) if p[3]}
         self.assertLessEqual(len(palette), 4)
-        self.assertEqual(set(frames[0].getchannel('A').get_flattened_data()), {0, 255})
+        self.assertEqual(set(pixels_of(frames[0].getchannel('A'))), {0, 255})
         self.assertEqual(frames[0].getpixel((2, 0)), (0, 0, 0, 0))
         self.assertEqual(frames[0].getpixel((3, 0))[3], 255)
 

@@ -1,4 +1,4 @@
-﻿# Windows 7 / PowerShell 2.0. No modern script is parsed or helper installed.
+# Windows 7 / PowerShell 2.0. No modern script is parsed or helper installed.
 [CmdletBinding(SupportsShouldProcess=$true)]
 param([string]$Script = 'install-theme.ps1', [string]$Root,
       [ValidateSet(32,48,64,96,128)][int]$Size = 48,

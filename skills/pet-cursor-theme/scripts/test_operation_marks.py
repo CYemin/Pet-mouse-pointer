@@ -1,6 +1,7 @@
 """Check functional-arrow isolation, anchoring and preserved animation content."""
 import unittest
 from pathlib import Path
+from pixel_data import pixels_of
 from PIL import Image, ImageDraw
 from operation_marks import apply_operation_marks, _remove_old
 
@@ -35,7 +36,7 @@ class OperationMarkTests(unittest.TestCase):
         self.assertNotEqual(result[0].tobytes(), result[1].tobytes())
         for image in result:
             self.assertEqual(image.getpixel(anchor)[3], 255)
-            self.assertLessEqual(set(image.getchannel('A').get_flattened_data()), {0, 255})
+            self.assertLessEqual(set(pixels_of(image.getchannel('A'))), {0, 255})
 
     def test_touching_mark_removal_protects_reviewed_pet_region(self):
         frame = Image.new('RGBA', (48, 48))

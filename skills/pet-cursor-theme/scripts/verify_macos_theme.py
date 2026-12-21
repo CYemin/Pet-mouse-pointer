@@ -17,7 +17,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def verify_theme(target, source):
+def verify_theme(target, source, sizes=SIZES):
     target, source = Path(target), Path(source)
     report = json.loads((target / 'verification.json').read_text(encoding='utf-8'))
     original = json.loads((source / 'manifest.json').read_text(encoding='utf-8'))
@@ -27,7 +27,8 @@ def verify_theme(target, source):
     require(report['source_asset_revision'] == original.get('asset_revision'), 'Source revision differs')
     require(set(timing) == set(ROLE_MAP), 'Incomplete exported role set')
     totals = dict(cape_files=0, cursor_entries=0, png_strips=0, embedded_frames=0)
-    for size in SIZES:
+    require(report['sizes_points'] == list(sizes), 'Unexpected point sizes')
+    for size in sizes:
         path = target / f'{source.name}-{size}pt.cape'
         data = path.read_bytes()
         require(hashlib.sha256(data).hexdigest() == report['sha256'][path.name], 'File hash mismatch')

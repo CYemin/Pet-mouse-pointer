@@ -1,0 +1,1 @@
+Windows 7通过windows-entry.ps1自动分派到windows7-theme.ps1。保留原系统备份，应用15种受支持指针；位置和人员素材仍保留。默认48px，五档调整只作用于当前宠物。无需升级PowerShell；请保留系统.NET Framework 3.5。未进行Windows 7桌面真机安装验收。

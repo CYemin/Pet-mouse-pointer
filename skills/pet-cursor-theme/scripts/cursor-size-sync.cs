@@ -2,7 +2,7 @@
 // Usage: cursor-size-sync.exe config.xml | --stop config.xml | --self-test
 // No service, administrator privileges, UI, network, or idle polling is used.
 // Configuration: <cursorSizeSync enabled="true"><schemeName>Pet theme 48</schemeName>
-// <installedDirectory>C:\...\installed</installedDirectory><initialSliderSize>1</initialSliderSize>
+// <installedDirectory>installed</installedDirectory><initialSliderSize>1</initialSliderSize>
 // <initialPixelSize>48</initialPixelSize><cursors><cursor role="Arrow" id="32512"
 // file="normal.ani"/>...all 17 roles...</cursors></cursorSizeSync>
 // The installer owns startup registration. --stop returns 3 on timeout: the

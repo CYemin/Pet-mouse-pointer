@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "sheltie-red-merle-pixel",
+    "name": "喜乐蒂 · 红陨石",
+    "edition": "normal",
+    "preview": "docs/animations/sheltie-red-merle-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-red-merle-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-red-merle-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-red-merle-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-sheltie-red-merle-pixel",
+    "name": "喜乐蒂 · 红陨石",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-sheltie-red-merle-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-red-merle-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-red-merle-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-red-merle-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "pet-pixel-complete",
+    "name": "喜乐蒂 · 貂色",
+    "edition": "normal",
+    "preview": "docs/animations/pet-pixel-complete/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/pet-pixel-complete-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/pet-pixel-complete-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/pet-pixel-complete-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-pet-pixel-complete",
+    "name": "喜乐蒂 · 貂色",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-pet-pixel-complete/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-pet-pixel-complete-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-pet-pixel-complete-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-pet-pixel-complete-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "sheltie-dark-sable-pixel",
+    "name": "喜乐蒂 · 深貂色",
+    "edition": "normal",
+    "preview": "docs/animations/sheltie-dark-sable-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-dark-sable-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-dark-sable-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-dark-sable-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-sheltie-dark-sable-pixel",
+    "name": "喜乐蒂 · 深貂色",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-sheltie-dark-sable-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-dark-sable-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-dark-sable-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-dark-sable-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "sheltie-tricolor-pixel",
+    "name": "喜乐蒂 · 三色",
+    "edition": "normal",
+    "preview": "docs/animations/sheltie-tricolor-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-tricolor-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-tricolor-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-tricolor-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-sheltie-tricolor-pixel",
+    "name": "喜乐蒂 · 三色",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-sheltie-tricolor-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-tricolor-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-tricolor-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-tricolor-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "sheltie-blue-merle-pixel",
+    "name": "喜乐蒂 · 蓝陨石",
+    "edition": "normal",
+    "preview": "docs/animations/sheltie-blue-merle-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-blue-merle-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-blue-merle-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-blue-merle-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-sheltie-blue-merle-pixel",
+    "name": "喜乐蒂 · 蓝陨石",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-sheltie-blue-merle-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-blue-merle-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-blue-merle-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-blue-merle-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "sheltie-bi-black-pixel",
+    "name": "喜乐蒂 · 黑白",
+    "edition": "normal",
+    "preview": "docs/animations/sheltie-bi-black-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-bi-black-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-bi-black-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-bi-black-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-sheltie-bi-black-pixel",
+    "name": "喜乐蒂 · 黑白",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-sheltie-bi-black-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-bi-black-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-bi-black-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-bi-black-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "sheltie-bi-blue-pixel",
+    "name": "喜乐蒂 · 双色蓝陨石",
+    "edition": "normal",
+    "preview": "docs/animations/sheltie-bi-blue-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-bi-blue-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-bi-blue-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sheltie-bi-blue-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "xmas-sheltie-bi-blue-pixel",
+    "name": "喜乐蒂 · 双色蓝陨石",
+    "edition": "christmas",
+    "preview": "docs/animations/xmas-sheltie-bi-blue-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-bi-blue-pixel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-bi-blue-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sheltie-bi-blue-pixel-kylin-uos.zip"
+    },
+    "source": null
+  },
+  {
+    "id": "cat",
+    "name": "猫咪 · 橘猫",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cat/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cat"
+  },
+  {
+    "id": "xmas-cat",
+    "name": "猫咪 · 橘猫",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cat/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cat"
+  },
+  {
+    "id": "cat-silver",
+    "name": "猫咪 · 橘白",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cat-silver/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-silver-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-silver-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-silver-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cat-silver"
+  },
+  {
+    "id": "xmas-cat-silver",
+    "name": "猫咪 · 橘白",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cat-silver/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-silver-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-silver-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-silver-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cat-silver"
+  },
+  {
+    "id": "cat-tuxedo",
+    "name": "猫咪 · 黑白猫",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cat-tuxedo/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-tuxedo-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-tuxedo-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-tuxedo-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cat-tuxedo"
+  },
+  {
+    "id": "xmas-cat-tuxedo",
+    "name": "猫咪 · 黑白猫",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cat-tuxedo/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-tuxedo-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-tuxedo-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-tuxedo-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cat-tuxedo"
+  },
+  {
+    "id": "cat-calico",
+    "name": "猫咪 · 三花",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cat-calico/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-calico-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-calico-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-calico-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cat-calico"
+  },
+  {
+    "id": "xmas-cat-calico",
+    "name": "猫咪 · 三花",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cat-calico/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-calico-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-calico-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-calico-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cat-calico"
+  },
+  {
+    "id": "cat-cream",
+    "name": "猫咪 · 纯白猫",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cat-cream/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-cream-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-cream-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cat-cream-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cat-cream"
+  },
+  {
+    "id": "xmas-cat-cream",
+    "name": "猫咪 · 纯白猫",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cat-cream/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-cream-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-cream-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cat-cream-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cat-cream"
+  },
+  {
+    "id": "cockatiel",
+    "name": "玄凤鹦鹉 · 原始灰",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cockatiel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cockatiel"
+  },
+  {
+    "id": "xmas-cockatiel",
+    "name": "玄凤鹦鹉 · 原始灰",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cockatiel/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cockatiel"
+  },
+  {
+    "id": "cockatiel-lutino",
+    "name": "玄凤鹦鹉 · 黄化",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cockatiel-lutino/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-lutino-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-lutino-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-lutino-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cockatiel-lutino"
+  },
+  {
+    "id": "xmas-cockatiel-lutino",
+    "name": "玄凤鹦鹉 · 黄化",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cockatiel-lutino/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-lutino-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-lutino-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-lutino-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cockatiel-lutino"
+  },
+  {
+    "id": "cockatiel-pearl",
+    "name": "玄凤鹦鹉 · 珍珠灰",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/cockatiel-pearl/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-pearl-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-pearl-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/cockatiel-pearl-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/cockatiel-pearl"
+  },
+  {
+    "id": "xmas-cockatiel-pearl",
+    "name": "玄凤鹦鹉 · 珍珠灰",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-cockatiel-pearl/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-pearl-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-pearl-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-cockatiel-pearl-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-cockatiel-pearl"
+  },
+  {
+    "id": "gecko",
+    "name": "豹纹守宫 · 经典金黄",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/gecko/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/gecko"
+  },
+  {
+    "id": "xmas-gecko",
+    "name": "豹纹守宫 · 经典金黄",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-gecko/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-gecko"
+  },
+  {
+    "id": "gecko-snow",
+    "name": "豹纹守宫 · 麦克雪",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/gecko-snow/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-snow-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-snow-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-snow-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/gecko-snow"
+  },
+  {
+    "id": "xmas-gecko-snow",
+    "name": "豹纹守宫 · 麦克雪",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-gecko-snow/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-snow-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-snow-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-snow-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-gecko-snow"
+  },
+  {
+    "id": "gecko-lavender",
+    "name": "豹纹守宫 · 薰衣草斑",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/gecko-lavender/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-lavender-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-lavender-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/gecko-lavender-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/gecko-lavender"
+  },
+  {
+    "id": "xmas-gecko-lavender",
+    "name": "豹纹守宫 · 薰衣草斑",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-gecko-lavender/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-lavender-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-lavender-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-gecko-lavender-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-gecko-lavender"
+  },
+  {
+    "id": "longhair-ragdoll",
+    "name": "布偶 · 蓝双色",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/longhair-ragdoll/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-ragdoll-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-ragdoll-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-ragdoll-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/longhair-ragdoll"
+  },
+  {
+    "id": "xmas-longhair-ragdoll",
+    "name": "布偶 · 蓝双色",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-longhair-ragdoll/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-ragdoll-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-ragdoll-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-ragdoll-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-longhair-ragdoll"
+  },
+  {
+    "id": "longhair-golden",
+    "name": "长毛猫 · 金渐层",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/longhair-golden/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-golden-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-golden-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-golden-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/longhair-golden"
+  },
+  {
+    "id": "xmas-longhair-golden",
+    "name": "长毛猫 · 金渐层",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-longhair-golden/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-golden-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-golden-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-golden-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-longhair-golden"
+  },
+  {
+    "id": "longhair-silver",
+    "name": "长毛猫 · 银渐层",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/longhair-silver/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-silver-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-silver-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/longhair-silver-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/longhair-silver"
+  },
+  {
+    "id": "xmas-longhair-silver",
+    "name": "长毛猫 · 银渐层",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-longhair-silver/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-silver-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-silver-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-longhair-silver-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-longhair-silver"
+  },
+  {
+    "id": "seed-hamster-golden",
+    "name": "瓜子仓鼠 · 金黄",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/seed-hamster-golden/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-golden-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-golden-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-golden-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/seed-hamster-golden"
+  },
+  {
+    "id": "xmas-seed-hamster-golden",
+    "name": "瓜子仓鼠 · 金黄",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-seed-hamster-golden/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-golden-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-golden-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-golden-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-seed-hamster-golden"
+  },
+  {
+    "id": "seed-hamster-silver",
+    "name": "瓜子仓鼠 · 银灰",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/seed-hamster-silver/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-silver-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-silver-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-silver-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/seed-hamster-silver"
+  },
+  {
+    "id": "xmas-seed-hamster-silver",
+    "name": "瓜子仓鼠 · 银灰",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-seed-hamster-silver/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-silver-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-silver-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-silver-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-seed-hamster-silver"
+  },
+  {
+    "id": "seed-hamster-ivory",
+    "name": "瓜子仓鼠 · 奶白",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/seed-hamster-ivory/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-ivory-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-ivory-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/seed-hamster-ivory-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/seed-hamster-ivory"
+  },
+  {
+    "id": "xmas-seed-hamster-ivory",
+    "name": "瓜子仓鼠 · 奶白",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-seed-hamster-ivory/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-ivory-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-ivory-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-seed-hamster-ivory-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-seed-hamster-ivory"
+  },
+  {
+    "id": "lop-rabbit",
+    "name": "垂耳兔",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/lop-rabbit/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/lop-rabbit-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/lop-rabbit-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/lop-rabbit-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/lop-rabbit"
+  },
+  {
+    "id": "xmas-lop-rabbit",
+    "name": "垂耳兔",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-lop-rabbit/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-lop-rabbit-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-lop-rabbit-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-lop-rabbit-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-lop-rabbit"
+  },
+  {
+    "id": "sugar-glider",
+    "name": "蜜袋鼯",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/sugar-glider/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sugar-glider-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sugar-glider-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/sugar-glider-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/sugar-glider"
+  },
+  {
+    "id": "xmas-sugar-glider",
+    "name": "蜜袋鼯",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-sugar-glider/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sugar-glider-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sugar-glider-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-sugar-glider-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-sugar-glider"
+  },
+  {
+    "id": "hedgehog",
+    "name": "刺猬",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/hedgehog/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/hedgehog-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/hedgehog-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/hedgehog-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/hedgehog"
+  },
+  {
+    "id": "xmas-hedgehog",
+    "name": "刺猬",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-hedgehog/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-hedgehog-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-hedgehog-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-hedgehog-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-hedgehog"
+  },
+  {
+    "id": "red-eared-slider",
+    "name": "巴西龟",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/red-eared-slider/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/red-eared-slider-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/red-eared-slider-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/red-eared-slider-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/red-eared-slider"
+  },
+  {
+    "id": "xmas-red-eared-slider",
+    "name": "巴西龟",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-red-eared-slider/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-red-eared-slider-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-red-eared-slider-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-red-eared-slider-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-red-eared-slider"
+  },
+  {
+    "id": "corn-snake",
+    "name": "玉米蛇",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/corn-snake/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/corn-snake-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/corn-snake-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/corn-snake-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/corn-snake"
+  },
+  {
+    "id": "xmas-corn-snake",
+    "name": "玉米蛇",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-corn-snake/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-corn-snake-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-corn-snake-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-corn-snake-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-corn-snake"
+  },
+  {
+    "id": "pacman-frog",
+    "name": "角蛙",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/pacman-frog/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/pacman-frog-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/pacman-frog-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/pacman-frog-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/pacman-frog"
+  },
+  {
+    "id": "xmas-pacman-frog",
+    "name": "角蛙",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-pacman-frog/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-pacman-frog-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-pacman-frog-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-pacman-frog-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-pacman-frog"
+  },
+  {
+    "id": "capybara",
+    "name": "水豚",
+    "edition": "normal",
+    "preview": "other-pets/previews/states/capybara/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/capybara-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/capybara-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/capybara-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/capybara"
+  },
+  {
+    "id": "xmas-capybara",
+    "name": "水豚",
+    "edition": "christmas",
+    "preview": "other-pets/previews/states/xmas-capybara/normal.gif",
+    "downloads": {
+      "Windows": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-capybara-windows.zip",
+      "macOS": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-capybara-macos.zip",
+      "银河麒麟_统信UOS通用": "https://github.com/CYemin/Pet-mouse-pointer/releases/download/pets-2026-12-22/xmas-capybara-kylin-uos.zip"
+    },
+    "source": "other-pets/edition-48/art/xmas-capybara"
+  },
+  {
+    "id": "golden-cream-pixel",
+    "name": "金毛 · 奶油金",
+    "edition": "normal",
+    "preview": "docs/animations/golden-cream-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-cream-pixel-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-cream-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-cream-pixel-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "golden-standard-pixel",
+    "name": "金毛 · 标准金",
+    "edition": "normal",
+    "preview": "docs/animations/golden-standard-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-standard-pixel-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-standard-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-standard-pixel-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "golden-light-pixel",
+    "name": "金毛 · 浅金",
+    "edition": "normal",
+    "preview": "docs/animations/golden-light-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-light-pixel-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-light-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-light-pixel-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "golden-dark-pixel",
+    "name": "金毛 · 深金",
+    "edition": "normal",
+    "preview": "docs/animations/golden-dark-pixel/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-dark-pixel-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-dark-pixel-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/golden-dark-pixel-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "bichon-photo-v3",
+    "name": "比熊 · 雪白蓝胸背",
+    "edition": "normal",
+    "preview": "docs/animations/bichon-photo-v3/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-photo-v3-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-photo-v3-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-photo-v3-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "bichon-cream-coral-v5",
+    "name": "比熊 · 奶油珊瑚",
+    "edition": "normal",
+    "preview": "docs/animations/bichon-cream-coral-v5/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-cream-coral-v5-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-cream-coral-v5-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-cream-coral-v5-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "bichon-ice-lilac-v5",
+    "name": "比熊 · 冰白丁香",
+    "edition": "normal",
+    "preview": "docs/animations/bichon-ice-lilac-v5/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-ice-lilac-v5-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-ice-lilac-v5-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/bichon-ice-lilac-v5-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "teddy-profile-v6",
+    "name": "泰迪 · 杏棕粉蓝",
+    "edition": "normal",
+    "preview": "docs/animations/teddy-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "teddy-cream-profile-v6",
+    "name": "泰迪 · 奶油杏",
+    "edition": "normal",
+    "preview": "docs/animations/teddy-cream-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-cream-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-cream-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-cream-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "teddy-chocolate-profile-v6",
+    "name": "泰迪 · 巧克力棕",
+    "edition": "normal",
+    "preview": "docs/animations/teddy-chocolate-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-chocolate-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-chocolate-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/teddy-chocolate-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "corgi-photo-v3",
+    "name": "柯基 · 赤金白",
+    "edition": "normal",
+    "preview": "docs/animations/corgi-photo-v3/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-photo-v3-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-photo-v3-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-photo-v3-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "corgi-tricolor-v5",
+    "name": "柯基 · 黑头三色",
+    "edition": "normal",
+    "preview": "docs/animations/corgi-tricolor-v5/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-tricolor-v5-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-tricolor-v5-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-tricolor-v5-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "corgi-cream-v5",
+    "name": "柯基 · 奶油黄白",
+    "edition": "normal",
+    "preview": "docs/animations/corgi-cream-v5/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-cream-v5-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-cream-v5-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/corgi-cream-v5-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "swiss-profile-v6",
+    "name": "瑞牧 · 雪白",
+    "edition": "normal",
+    "preview": "docs/animations/swiss-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "swiss-ivory-profile-v6",
+    "name": "瑞牧 · 暖米白",
+    "edition": "normal",
+    "preview": "docs/animations/swiss-ivory-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-ivory-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-ivory-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-ivory-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "swiss-ice-profile-v6",
+    "name": "瑞牧 · 冰银白",
+    "edition": "normal",
+    "preview": "docs/animations/swiss-ice-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-ice-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-ice-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/swiss-ice-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "husky-profile-v6",
+    "name": "哈士奇 · 黑白棕瞳",
+    "edition": "normal",
+    "preview": "docs/animations/husky-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "husky-silver-profile-v6",
+    "name": "哈士奇 · 银灰白",
+    "edition": "normal",
+    "preview": "docs/animations/husky-silver-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-silver-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-silver-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-silver-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "husky-red-profile-v6",
+    "name": "哈士奇 · 红棕白",
+    "edition": "normal",
+    "preview": "docs/animations/husky-red-profile-v6/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-red-profile-v6-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-red-profile-v6-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/husky-red-profile-v6-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "westie-profile-v1",
+    "name": "西高地 · 雪白",
+    "edition": "normal",
+    "preview": "docs/animations/westie-profile-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/westie-profile-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/westie-profile-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/westie-profile-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "pomeranian-orange-v1",
+    "name": "博美 · 橘棕",
+    "edition": "normal",
+    "preview": "docs/animations/pomeranian-orange-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-orange-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-orange-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-orange-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "pomeranian-cream-v1",
+    "name": "博美 · 奶油白",
+    "edition": "normal",
+    "preview": "docs/animations/pomeranian-cream-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-cream-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-cream-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-cream-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "pomeranian-black-tan-v1",
+    "name": "博美 · 黑棕",
+    "edition": "normal",
+    "preview": "docs/animations/pomeranian-black-tan-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-black-tan-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-black-tan-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/pomeranian-black-tan-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "border-collie-black-white-v1",
+    "name": "边牧 · 黑白",
+    "edition": "normal",
+    "preview": "docs/animations/border-collie-black-white-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-black-white-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-black-white-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-black-white-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "border-collie-brown-white-v1",
+    "name": "边牧 · 棕白",
+    "edition": "normal",
+    "preview": "docs/animations/border-collie-brown-white-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-brown-white-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-brown-white-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-brown-white-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "border-collie-blue-merle-v1",
+    "name": "边牧 · 蓝陨石",
+    "edition": "normal",
+    "preview": "docs/animations/border-collie-blue-merle-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-blue-merle-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-blue-merle-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/border-collie-blue-merle-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "shiba-white-v1",
+    "name": "柴犬 · 白柴",
+    "edition": "normal",
+    "preview": "docs/animations/shiba-white-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-white-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-white-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-white-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "shiba-red-v1",
+    "name": "柴犬 · 赤柴",
+    "edition": "normal",
+    "preview": "docs/animations/shiba-red-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-red-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-red-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-red-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "shiba-black-tan-v1",
+    "name": "柴犬 · 黑柴",
+    "edition": "normal",
+    "preview": "docs/animations/shiba-black-tan-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-black-tan-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-black-tan-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-black-tan-v1-linux.tar.gz"
+    },
+    "source": null
+  },
+  {
+    "id": "shiba-sesame-v1",
+    "name": "柴犬 · 胡麻",
+    "edition": "normal",
+    "preview": "docs/animations/shiba-sesame-v1/normal.gif",
+    "downloads": {
+      "Windows": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-sesame-v1-windows.zip",
+      "macOS": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-sesame-v1-macos.zip",
+      "银河麒麟_统信UOS通用": "https://raw.githubusercontent.com/CYemin/Pet-mouse-pointer/main/downloads/themes/shiba-sesame-v1-linux.tar.gz"
+    },
+    "source": null
+  }
+]
