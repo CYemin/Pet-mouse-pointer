@@ -19,6 +19,13 @@
 
 [查看 SHA256SUMS.txt](SHA256SUMS.txt) 可核对 192 份新版安装包及合集和 90 份经典款。
 
+### 国内备用下载（百度网盘）
+
+如果 GitHub 下载较慢，可从百度网盘按 `版 / 系统 / 种类 / 颜色` 直接获取单款安装包（含普通版 61 款、圣诞版 31 款、各系统安装说明及 macOS 所需的 Mousecape 工具与许可）：
+
+- **链接**：[https://pan.baidu.com/s/1HZTHr2E66ZIsSIcc-tNWrg?pwd=pets](https://pan.baidu.com/s/1HZTHr2E66ZIsSIcc-tNWrg?pwd=pets)
+- **提取码**：`pets`
+
 ## 全部默认动画
 
 <a id="shelties"></a>
